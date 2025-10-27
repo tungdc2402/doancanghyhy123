@@ -1,0 +1,138 @@
+/* --- file: css/menu-style.css --- */
+
+/* Cài đặt chung cho toàn trang */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* --- Header & Navbar --- */
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 65px;
+}
+
+/* Lớp container để căn giữa nội dung */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Brand/Logo --- */
+.nav-brand a {
+    font-size: 24px;
+    font-weight: 700;
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* --- Các link điều hướng chính (bên trái) --- */
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 22px 5px; /* Tăng padding để dễ click */
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: #007bff;
+    transition: width 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* --- Thông tin người dùng (bên phải) --- */
+.nav-user {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-welcome {
+    color: #555;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-button {
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    color: #007bff;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.nav-button.register {
+    background-color: #007bff;
+    color: #fff;
+}
+.nav-button.register:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.nav-button.logout {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #fff;
+}
+.nav-button.logout:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+
+/* --- Footer --- */
+.main-footer {
+    background-color: #343a40;
+    color: #f8f9fa;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px; /* Tạo khoảng cách với nội dung chính */
+}
